@@ -1,0 +1,9 @@
+[project]
+name = "dicestats-cli"
+version = "0.1.0"
+description = "Seeded dice simulation with an ASCII histogram"
+authors = [{ name = "Maya Parker" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+dicestats = "dicestats.cli:main"
