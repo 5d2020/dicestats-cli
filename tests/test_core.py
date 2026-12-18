@@ -33,6 +33,14 @@ class ParseSpecTest(unittest.TestCase):
         with self.assertRaises(DiceError):
             parse_spec("2d1")
 
+    def test_too_many_dice(self):
+        with self.assertRaises(DiceError):
+            parse_spec("101d6")
+
+    def test_too_many_sides(self):
+        with self.assertRaises(DiceError):
+            parse_spec("1d1001")
+
 
 class RollTest(unittest.TestCase):
     def test_seed_repeats(self):
